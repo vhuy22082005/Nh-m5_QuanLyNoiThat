@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="NhanVien" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="NhanVien">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="IDNhanVien" type="xs:int" minOccurs="0" />
+                <xs:element name="HoTen" type="xs:string" minOccurs="0" />
+                <xs:element name="GioiTinh" type="xs:string" minOccurs="0" />
+                <xs:element name="NgaySinh" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="SoNha" type="xs:string" minOccurs="0" />
+                <xs:element name="TenDuong" type="xs:string" minOccurs="0" />
+                <xs:element name="QuanHuyen" type="xs:string" minOccurs="0" />
+                <xs:element name="TinhThanhPho" type="xs:string" minOccurs="0" />
+                <xs:element name="CCCD" type="xs:string" minOccurs="0" />
+                <xs:element name="Email" type="xs:string" minOccurs="0" />
+                <xs:element name="SDT" type="xs:string" minOccurs="0" />
+                <xs:element name="NgayBatDauLamViec" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <NhanVien>
+    <IDNhanVien>1</IDNhanVien>
+    <HoTen>ADMIN</HoTen>
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>1990-01-15T00:00:00+07:00</NgaySinh>
+    <SoNha>25</SoNha>
+    <TenDuong>Nguyễn Huệ</TenDuong>
+    <QuanHuyen>Quận 1</QuanHuyen>
+    <TinhThanhPho>Hồ Chí Minh</TinhThanhPho>
+    <CCCD>111111111111</CCCD>
+    <Email>nguyenvana@example.com</Email>
+    <SDT>0911111111</SDT>
+    <NgayBatDauLamViec>2020-05-01T00:00:00+07:00</NgayBatDauLamViec>
+  </NhanVien>
+  <NhanVien>
+    <IDNhanVien>3</IDNhanVien>
+    <HoTen>Võ Thị Mỹ Thuận</HoTen>
+    <GioiTinh>Nữ</GioiTinh>
+    <NgaySinh>1985-03-10T00:00:00+07:00</NgaySinh>
+    <SoNha>78</SoNha>
+    <TenDuong>Điện Biên Phủ</TenDuong>
+    <QuanHuyen>Bình Thạnh</QuanHuyen>
+    <TinhThanhPho>Đà Nẵng</TinhThanhPho>
+    <CCCD>333333333333</CCCD>
+    <Email>phamvanc@example.com</Email>
+    <SDT>0933333333</SDT>
+    <NgayBatDauLamViec>2019-11-20T00:00:00+07:00</NgayBatDauLamViec>
+  </NhanVien>
+  <NhanVien>
+    <IDNhanVien>4</IDNhanVien>
+    <HoTen>Nguyễn Thị Cẩm Nguyên</HoTen>
+    <GioiTinh>Nữ</GioiTinh>
+    <NgaySinh>1993-09-12T00:00:00+07:00</NgaySinh>
+    <SoNha>12</SoNha>
+    <TenDuong>Lý Thường Kiệt</TenDuong>
+    <QuanHuyen>Hải Châu</QuanHuyen>
+    <TinhThanhPho>Đà Nẵng</TinhThanhPho>
+    <CCCD>444444444444</CCCD>
+    <Email>hoangthid@example.com</Email>
+    <SDT>0944444444</SDT>
+    <NgayBatDauLamViec>2022-02-10T00:00:00+07:00</NgayBatDauLamViec>
+  </NhanVien>
+  <NhanVien>
+    <IDNhanVien>5</IDNhanVien>
+    <HoTen>Vũ Văn E</HoTen>
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>1987-06-25T00:00:00+07:00</NgaySinh>
+    <SoNha>34</SoNha>
+    <TenDuong>Nguyễn Văn Linh</TenDuong>
+    <QuanHuyen>Thanh Khê</QuanHuyen>
+    <TinhThanhPho>Đà Nẵng</TinhThanhPho>
+    <CCCD>555555555555</CCCD>
+    <Email>vuvane@example.com</Email>
+    <SDT>0955555555</SDT>
+    <NgayBatDauLamViec>2021-07-01T00:00:00+07:00</NgayBatDauLamViec>
+  </NhanVien>
+  <NhanVien>
+    <IDNhanVien>6</IDNhanVien>
+    <HoTen />
+    <GioiTinh>1223</GioiTinh>
+    <NgaySinh>2026-12-11T00:00:00+07:00</NgaySinh>
+    <SoNha />
+    <TenDuong />
+    <QuanHuyen />
+    <TinhThanhPho>da nang</TinhThanhPho>
+    <CCCD>12345678</CCCD>
+    <Email>tam</Email>
+    <SDT>123456789</SDT>
+    <NgayBatDauLamViec>2026-12-11T00:00:00+07:00</NgayBatDauLamViec>
+  </NhanVien>
+  <NhanVien>
+    <IDNhanVien>11</IDNhanVien>
+    <HoTen>na</HoTen>
+    <GioiTinh>1223</GioiTinh>
+    <NgaySinh>2026-12-11T00:00:00+07:00</NgaySinh>
+    <SoNha />
+    <TenDuong />
+    <QuanHuyen />
+    <TinhThanhPho>da nang</TinhThanhPho>
+    <CCCD>048305002814</CCCD>
+    <Email>hi</Email>
+    <SDT>048305002814</SDT>
+    <NgayBatDauLamViec>2026-12-11T00:00:00+07:00</NgayBatDauLamViec>
+  </NhanVien>
+</NewDataSet>
