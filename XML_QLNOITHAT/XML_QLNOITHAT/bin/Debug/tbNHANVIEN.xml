@@ -1,0 +1,239 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="_x0027_tbNHANVIEN_x0027_" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="_x0027_tbNHANVIEN_x0027_">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="IDNhanVien" type="xs:int" minOccurs="0" />
+                <xs:element name="HoTen" type="xs:string" minOccurs="0" />
+                <xs:element name="GioiTinh" type="xs:string" minOccurs="0" />
+                <xs:element name="NgaySinh" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="SoNha" type="xs:string" minOccurs="0" />
+                <xs:element name="TenDuong" type="xs:string" minOccurs="0" />
+                <xs:element name="QuanHuyen" type="xs:string" minOccurs="0" />
+                <xs:element name="TinhThanhPho" type="xs:string" minOccurs="0" />
+                <xs:element name="CCCD" type="xs:string" minOccurs="0" />
+                <xs:element name="Email" type="xs:string" minOccurs="0" />
+                <xs:element name="SDT" type="xs:string" minOccurs="0" />
+                <xs:element name="NgayBatDauLamViec" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>1</IDNhanVien>
+    <HoTen>Nguyễn Văn A</HoTen>
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>1990-01-15T00:00:00+07:00</NgaySinh>
+    <SoNha>25</SoNha>
+    <TenDuong>Nguyễn Huệ</TenDuong>
+    <QuanHuyen>Quận 1</QuanHuyen>
+    <TinhThanhPho>Hồ Chí Minh</TinhThanhPho>
+    <CCCD>111111111111</CCCD>
+    <Email>nguyenvana@example.com</Email>
+    <SDT>0911111111</SDT>
+    <NgayBatDauLamViec>2020-05-01T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>2</IDNhanVien>
+    <HoTen>Lê Thị B</HoTen>
+    <GioiTinh>Nữ</GioiTinh>
+    <NgaySinh>1992-07-20T00:00:00+07:00</NgaySinh>
+    <SoNha>56</SoNha>
+    <TenDuong>Hai Bà Trưng</TenDuong>
+    <QuanHuyen>Quận 3</QuanHuyen>
+    <TinhThanhPho>Hà Nội</TinhThanhPho>
+    <CCCD>222222222222</CCCD>
+    <Email>lethib@example.com</Email>
+    <SDT>0922222222</SDT>
+    <NgayBatDauLamViec>2021-08-15T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>3</IDNhanVien>
+    <HoTen>Phạm Văn C</HoTen>
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>1985-03-10T00:00:00+07:00</NgaySinh>
+    <SoNha>78</SoNha>
+    <TenDuong>Điện Biên Phủ</TenDuong>
+    <QuanHuyen>Bình Thạnh</QuanHuyen>
+    <TinhThanhPho>Hồ Chí Minh</TinhThanhPho>
+    <CCCD>333333333333</CCCD>
+    <Email>phamvanc@example.com</Email>
+    <SDT>0933333333</SDT>
+    <NgayBatDauLamViec>2019-11-20T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>4</IDNhanVien>
+    <HoTen>Hoàng Thị D</HoTen>
+    <GioiTinh>Nữ</GioiTinh>
+    <NgaySinh>1993-09-12T00:00:00+07:00</NgaySinh>
+    <SoNha>12</SoNha>
+    <TenDuong>Lý Thường Kiệt</TenDuong>
+    <QuanHuyen>Hải Châu</QuanHuyen>
+    <TinhThanhPho>Đà Nẵng</TinhThanhPho>
+    <CCCD>444444444444</CCCD>
+    <Email>hoangthid@example.com</Email>
+    <SDT>0944444444</SDT>
+    <NgayBatDauLamViec>2022-02-10T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>5</IDNhanVien>
+    <HoTen>Vũ Văn E</HoTen>
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>1987-06-25T00:00:00+07:00</NgaySinh>
+    <SoNha>34</SoNha>
+    <TenDuong>Nguyễn Văn Linh</TenDuong>
+    <QuanHuyen>Thanh Khê</QuanHuyen>
+    <TinhThanhPho>Đà Nẵng</TinhThanhPho>
+    <CCCD>555555555555</CCCD>
+    <Email>vuvane@example.com</Email>
+    <SDT>0955555555</SDT>
+    <NgayBatDauLamViec>2021-07-01T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>6</IDNhanVien>
+    <HoTen>Đặng Thị F</HoTen>
+    <GioiTinh>Nữ</GioiTinh>
+    <NgaySinh>1991-11-30T00:00:00+07:00</NgaySinh>
+    <SoNha>89</SoNha>
+    <TenDuong>Phan Chu Trinh</TenDuong>
+    <QuanHuyen>Quận 5</QuanHuyen>
+    <TinhThanhPho>Hồ Chí Minh</TinhThanhPho>
+    <CCCD>666666666666</CCCD>
+    <Email>dangthif@example.com</Email>
+    <SDT>0966666666</SDT>
+    <NgayBatDauLamViec>2020-09-15T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>7</IDNhanVien>
+    <HoTen>Ngô Văn G</HoTen>
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>1989-04-18T00:00:00+07:00</NgaySinh>
+    <SoNha>45</SoNha>
+    <TenDuong>Hoàng Diệu</TenDuong>
+    <QuanHuyen>Quận 10</QuanHuyen>
+    <TinhThanhPho>Hồ Chí Minh</TinhThanhPho>
+    <CCCD>777777777777</CCCD>
+    <Email>ngovang@example.com</Email>
+    <SDT>0977777777</SDT>
+    <NgayBatDauLamViec>2019-12-20T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>8</IDNhanVien>
+    <HoTen>Bùi Thị H</HoTen>
+    <GioiTinh>Nữ</GioiTinh>
+    <NgaySinh>1994-02-05T00:00:00+07:00</NgaySinh>
+    <SoNha>67</SoNha>
+    <TenDuong>Trần Phú</TenDuong>
+    <QuanHuyen>Hải Châu</QuanHuyen>
+    <TinhThanhPho>Đà Nẵng</TinhThanhPho>
+    <CCCD>888888888888</CCCD>
+    <Email>buithih@example.com</Email>
+    <SDT>0988888888</SDT>
+    <NgayBatDauLamViec>2023-03-01T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>9</IDNhanVien>
+    <HoTen>Trịnh Văn I</HoTen>
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>1986-08-22T00:00:00+07:00</NgaySinh>
+    <SoNha>23</SoNha>
+    <TenDuong>Nguyễn Trãi</TenDuong>
+    <QuanHuyen>Quận 4</QuanHuyen>
+    <TinhThanhPho>Hồ Chí Minh</TinhThanhPho>
+    <CCCD>999999999999</CCCD>
+    <Email>trinhvani@example.com</Email>
+    <SDT>0999999999</SDT>
+    <NgayBatDauLamViec>2022-06-15T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>10</IDNhanVien>
+    <HoTen>Phan Thị J</HoTen>
+    <GioiTinh>Nữ</GioiTinh>
+    <NgaySinh>1997-07-10T00:00:00+07:00</NgaySinh>
+    <SoNha>11</SoNha>
+    <TenDuong>Lê Duẩn</TenDuong>
+    <QuanHuyen>Thanh Khê</QuanHuyen>
+    <TinhThanhPho>Đà Nẵng</TinhThanhPho>
+    <CCCD>101010101010</CCCD>
+    <Email>phanthij@example.com</Email>
+    <SDT>0910101010</SDT>
+    <NgayBatDauLamViec>2024-01-20T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>11</IDNhanVien>
+    <HoTen>Tạ Văn K</HoTen>
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>1983-05-14T00:00:00+07:00</NgaySinh>
+    <SoNha>77</SoNha>
+    <TenDuong>Nguyễn Tri Phương</TenDuong>
+    <QuanHuyen>Quận 7</QuanHuyen>
+    <TinhThanhPho>Hồ Chí Minh</TinhThanhPho>
+    <CCCD>121212121212</CCCD>
+    <Email>tavank@example.com</Email>
+    <SDT>0912121212</SDT>
+    <NgayBatDauLamViec>2018-11-11T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>12</IDNhanVien>
+    <HoTen>Đỗ Thị L</HoTen>
+    <GioiTinh>Nữ</GioiTinh>
+    <NgaySinh>1990-09-09T00:00:00+07:00</NgaySinh>
+    <SoNha>88</SoNha>
+    <TenDuong>Nguyễn Văn Cừ</TenDuong>
+    <QuanHuyen>Quận 2</QuanHuyen>
+    <TinhThanhPho>Hồ Chí Minh</TinhThanhPho>
+    <CCCD>131313131313</CCCD>
+    <Email>dothil@example.com</Email>
+    <SDT>0913131313</SDT>
+    <NgayBatDauLamViec>2023-09-01T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>13</IDNhanVien>
+    <HoTen>Nguyễn Văn M</HoTen>
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>1984-12-25T00:00:00+07:00</NgaySinh>
+    <SoNha>19</SoNha>
+    <TenDuong>Pasteur</TenDuong>
+    <QuanHuyen>Quận 3</QuanHuyen>
+    <TinhThanhPho>Hà Nội</TinhThanhPho>
+    <CCCD>141414141414</CCCD>
+    <Email>nguyenvanm@example.com</Email>
+    <SDT>0914141414</SDT>
+    <NgayBatDauLamViec>2022-12-15T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>14</IDNhanVien>
+    <HoTen />
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>2025-11-25T00:00:00+07:00</NgaySinh>
+    <SoNha />
+    <TenDuong />
+    <QuanHuyen />
+    <TinhThanhPho />
+    <CCCD />
+    <Email />
+    <SDT />
+    <NgayBatDauLamViec>2025-11-25T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+  <_x0027_tbNHANVIEN_x0027_>
+    <IDNhanVien>17</IDNhanVien>
+    <HoTen>quynh</HoTen>
+    <GioiTinh>Nam</GioiTinh>
+    <NgaySinh>2025-11-25T00:00:00+07:00</NgaySinh>
+    <SoNha>quertyui</SoNha>
+    <TenDuong>13dueng</TenDuong>
+    <QuanHuyen>sdfgfdsa</QuanHuyen>
+    <TinhThanhPho>dà nang</TinhThanhPho>
+    <CCCD>1234567</CCCD>
+    <Email>trandang@gmail.com</Email>
+    <SDT>1234560991</SDT>
+    <NgayBatDauLamViec>2025-11-25T00:00:00+07:00</NgayBatDauLamViec>
+  </_x0027_tbNHANVIEN_x0027_>
+</NewDataSet>
