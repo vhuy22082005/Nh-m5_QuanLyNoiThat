@@ -1,0 +1,51 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="KhachHang" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="KhachHang">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="IDKhachHang" type="xs:int" minOccurs="0" />
+                <xs:element name="HoTen" type="xs:string" minOccurs="0" />
+                <xs:element name="NgaySinh" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="GioiTinh" type="xs:string" minOccurs="0" />
+                <xs:element name="CCCD" type="xs:string" minOccurs="0" />
+                <xs:element name="SDT" type="xs:string" minOccurs="0" />
+                <xs:element name="DiaChi" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <KhachHang>
+    <IDKhachHang>1</IDKhachHang>
+    <HoTen>Võ Minh Trí</HoTen>
+    <NgaySinh>1990-09-18T00:00:00+07:00</NgaySinh>
+    <GioiTinh>Nam</GioiTinh>
+    <CCCD>012345678911</CCCD>
+    <SDT>0935123456</SDT>
+    <DiaChi>120 Lê Duẩn, Hải Châu, Đà Nẵng</DiaChi>
+  </KhachHang>
+  <KhachHang>
+    <IDKhachHang>2</IDKhachHang>
+    <HoTen>Lê Thị Hồng</HoTen>
+    <NgaySinh>1988-04-25T00:00:00+07:00</NgaySinh>
+    <GioiTinh>Nữ</GioiTinh>
+    <CCCD>098765432111</CCCD>
+    <SDT>0988654321</SDT>
+    <DiaChi>78 Nguyễn Hoàng, Thanh Khê, Đà Nẵng</DiaChi>
+  </KhachHang>
+  <KhachHang>
+    <IDKhachHang>3</IDKhachHang>
+    <HoTen>tam</HoTen>
+    <NgaySinh>2026-12-11T00:00:00+07:00</NgaySinh>
+    <GioiTinh>Nữ</GioiTinh>
+    <CCCD>048305002814</CCCD>
+    <SDT />
+    <DiaChi />
+  </KhachHang>
+</NewDataSet>
