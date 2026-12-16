@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SANPHAM>
+  <SanPham>
+    <IDSanPham>1</IDSanPham>
+    <TenSanPham>Bàn gỗ sồi</TenSanPham>
+    <DonGia>3500000</DonGia>
+    <SoLuongTon>20</SoLuongTon>
+    <SoLuongDaBan>5</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>2</IDSanPham>
+    <TenSanPham>Ghế sofa da</TenSanPham>
+    <DonGia>7800000</DonGia>
+    <SoLuongTon>10</SoLuongTon>
+    <SoLuongDaBan>2</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>3</IDSanPham>
+    <TenSanPham>Tủ quần áo 3 cánh</TenSanPham>
+    <DonGia>6200000</DonGia>
+    <SoLuongTon>15</SoLuongTon>
+    <SoLuongDaBan>3</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>4</IDSanPham>
+    <TenSanPham>Bàn làm việc kèm ghế</TenSanPham>
+    <DonGia>9800000</DonGia>
+    <SoLuongTon>10</SoLuongTon>
+    <SoLuongDaBan>2</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>5</IDSanPham>
+    <TenSanPham>Tủ quần áo 2 cánh</TenSanPham>
+    <DonGia>5500000</DonGia>
+    <SoLuongTon>12</SoLuongTon>
+    <SoLuongDaBan>3</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>6</IDSanPham>
+    <TenSanPham>Kệ giày</TenSanPham>
+    <DonGia>1200000</DonGia>
+    <SoLuongTon>15</SoLuongTon>
+    <SoLuongDaBan>10</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>7</IDSanPham>
+    <TenSanPham>Kệ tivi hiện đại</TenSanPham>
+    <DonGia>2800000</DonGia>
+    <SoLuongTon>25</SoLuongTon>
+    <SoLuongDaBan>7</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>8</IDSanPham>
+    <TenSanPham>Bàn trà kính cường lực</TenSanPham>
+    <DonGia>2500000</DonGia>
+    <SoLuongTon>12</SoLuongTon>
+    <SoLuongDaBan>4</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>9</IDSanPham>
+    <TenSanPham>Kệ sách treo tường</TenSanPham>
+    <DonGia>950000</DonGia>
+    <SoLuongTon>30</SoLuongTon>
+    <SoLuongDaBan>12</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>10</IDSanPham>
+    <TenSanPham>Ghế gaming cao cấp</TenSanPham>
+    <DonGia>4200000</DonGia>
+    <SoLuongTon>8</SoLuongTon>
+    <SoLuongDaBan>3</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>12</IDSanPham>
+    <TenSanPham>Ghế Xoay Đa Chiều</TenSanPham>
+    <DonGia>200000000</DonGia>
+    <SoLuongTon>102</SoLuongTon>
+    <SoLuongDaBan>0</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>13</IDSanPham>
+    <TenSanPham>Giường Tầng</TenSanPham>
+    <DonGia>1200000</DonGia>
+    <SoLuongTon>12</SoLuongTon>
+    <SoLuongDaBan>0</SoLuongDaBan>
+  </SanPham>
+  <SanPham>
+    <IDSanPham>14</IDSanPham>
+    <TenSanPham>Giường</TenSanPham>
+    <DonGia>120000000</DonGia>
+    <SoLuongTon>12</SoLuongTon>
+    <SoLuongDaBan>0</SoLuongDaBan>
+  </SanPham>
+</SANPHAM>
