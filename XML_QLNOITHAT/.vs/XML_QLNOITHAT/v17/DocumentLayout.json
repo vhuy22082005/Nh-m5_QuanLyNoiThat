@@ -1,0 +1,623 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\quanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\quanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\canhannhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\canhannhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\quanlydoanhthu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\quanlydoanhthu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\class\\filexml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\class\\filexml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\trangchunv.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\trangchunv.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\quanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\quanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\trangchunv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\trangchunv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\class\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\class\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|c:\\users\\asus\\downloads\\bcck_xml_nhom25\\bcck_xml_nhom25\\xml_qlnoithat\\xml_qlnoithat\\ui\\quanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\quanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\quanlykhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\quanlykhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\class\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\class\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\quanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\quanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\quanlykhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\quanlykhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\quanlydoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\quanlydoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\trangchunv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\trangchunv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\canhannhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\canhannhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\quanlykhachhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\quanlykhachhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\img\\ic_coffe_cup.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\img\\ic_coffe_cup.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\img\\ic_add.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\img\\ic_add.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\img\\ic_account.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\img\\ic_account.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\img\\ic_lock_password.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\img\\ic_lock_password.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\donhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\donhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\ui\\quanlydoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\ui\\quanlydoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\xml_qlnoithat\\img\\ic_customer.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{1B65A5E2-6AB9-4ADA-96E7-42DCB3941B53}|XML_QLNOITHAT\\XML_QLNOITHAT.csproj|solutionrelative:xml_qlnoithat\\img\\ic_customer.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 218,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 260,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3fd5e0cc-709a-4f8c-94c3-7f0f8dff5bb2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DonHang.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\DonHang.Designer.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\DonHang.Designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\DonHang.Designer.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\DonHang.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T17:25:37.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\Form1.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\Form1.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\Form1.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAYwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T10:52:14.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CaNhanNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\CaNhanNhanVien.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\CaNhanNhanVien.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\CaNhanNhanVien.cs [Design]",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\CaNhanNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:35:49.733Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DonHang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\DonHang.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\DonHang.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\DonHang.cs [Design]",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\DonHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T09:04:50.412Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DonHang.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\DonHang.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\DonHang.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\DonHang.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\DonHang.cs",
+              "ViewState": "AgIAAP0BAAAAAAAAAAAQwCECAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T09:05:59.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\Form1.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\Form1.cs [Design]",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:28:12.415Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QuanLySanPham.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLySanPham.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\QuanLySanPham.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLySanPham.cs [Design]",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\QuanLySanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:26:37.029Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileXml.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\class\\FileXml.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\class\\FileXml.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\class\\FileXml.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\class\\FileXml.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAKMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:02:03.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\HoaDon.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\HoaDon.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\HoaDon.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\HoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T06:46:12.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrangChu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\TrangChu.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\TrangChu.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\TrangChu.cs [Design]",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\TrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T10:52:47.013Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuanLyNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyNhanVien.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\QuanLyNhanVien.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyNhanVien.cs [Design]",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\QuanLyNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:25:33.983Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HoaDon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\HoaDon.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\HoaDon.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\HoaDon.cs [Design]",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\HoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:30:47.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CaNhanNhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\CaNhanNhanVien.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\CaNhanNhanVien.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\CaNhanNhanVien.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\CaNhanNhanVien.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T06:11:23.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TrangChuNV.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\TrangChuNV.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\TrangChuNV.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\TrangChuNV.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\TrangChuNV.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:36:36.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TrangChuNV.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\TrangChuNV.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\TrangChuNV.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\TrangChuNV.cs [Design]",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\TrangChuNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T10:55:29.598Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "QuanLyDoanhThu.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyDoanhThu.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\QuanLyDoanhThu.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyDoanhThu.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\QuanLyDoanhThu.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAQwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T06:08:04.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "QuanLyDoanhThu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyDoanhThu.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\QuanLyDoanhThu.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyDoanhThu.cs [Design]",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\QuanLyDoanhThu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:26:18.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QuanLySanPham.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLySanPham.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\QuanLySanPham.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLySanPham.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\QuanLySanPham.cs",
+              "ViewState": "AgIAAD4BAAAAAAAAAAAQwFwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:25:07.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "QuanLyKhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyKhachHang.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\QuanLyKhachHang.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyKhachHang.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\QuanLyKhachHang.cs",
+              "ViewState": "AgIAADcBAAAAAAAAAAAAAFkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:38:47.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuanLyKhachHang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyKhachHang.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\QuanLyKhachHang.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyKhachHang.cs [Design]",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\QuanLyKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:26:00.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuanLyNhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyNhanVien.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\QuanLyNhanVien.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyNhanVien.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\QuanLyNhanVien.cs",
+              "ViewState": "AgIAAGYBAAAAAAAAAAAIwIYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:36:41.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TrangChu.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\TrangChu.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\TrangChu.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\TrangChu.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\TrangChu.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:26:59.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\class\\NhanVien.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\class\\NhanVien.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\class\\NhanVien.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\class\\NhanVien.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwBIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:08:31.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\class\\KhachHang.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\class\\KhachHang.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\class\\KhachHang.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\class\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:08:27.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\Program.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\Program.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:57:26.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ic_coffe_cup.png - PNG [96x96, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\img\\ic_coffe_cup.png",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\img\\ic_coffe_cup.png",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\img\\ic_coffe_cup.png - PNG [96x96, 32 bit, PNG]",
+              "RelativeToolTip": "XML_QLNOITHAT\\img\\ic_coffe_cup.png - PNG [96x96, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-16T07:24:03.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ic_account.png - PNG [96x96, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\img\\ic_account.png",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\img\\ic_account.png",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\img\\ic_account.png - PNG [96x96, 32 bit, PNG]",
+              "RelativeToolTip": "XML_QLNOITHAT\\img\\ic_account.png - PNG [96x96, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-16T07:24:06.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ic_lock_password.png - PNG [96x96, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\img\\ic_lock_password.png",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\img\\ic_lock_password.png",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\img\\ic_lock_password.png - PNG [96x96, 32 bit, PNG]",
+              "RelativeToolTip": "XML_QLNOITHAT\\img\\ic_lock_password.png - PNG [96x96, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-16T07:24:42.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ic_add.png - PNG [96x96, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\img\\ic_add.png",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\img\\ic_add.png",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\img\\ic_add.png - PNG [96x96, 32 bit, PNG]",
+              "RelativeToolTip": "XML_QLNOITHAT\\img\\ic_add.png - PNG [96x96, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-16T07:24:04.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ic_customer.png - PNG [96x96, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\img\\ic_customer.png",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\img\\ic_customer.png",
+              "ToolTip": "E:\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\img\\ic_customer.png - PNG [96x96, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-16T07:24:02.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\App.config",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\App.config",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\App.config",
+              "RelativeToolTip": "XML_QLNOITHAT\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-15T03:17:08.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\packages.config",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\packages.config",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\packages.config",
+              "RelativeToolTip": "XML_QLNOITHAT\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-15T03:17:12.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "QuanLyKhachHang.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyKhachHang.Designer.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\QuanLyKhachHang.Designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyKhachHang.Designer.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\QuanLyKhachHang.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T18:47:45.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuanLyDoanhThu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyDoanhThu.Designer.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\QuanLyDoanhThu.Designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\QuanLyDoanhThu.Designer.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\QuanLyDoanhThu.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:17:42.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrangChuNV.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\TrangChuNV.Designer.cs",
+              "RelativeDocumentMoniker": "XML_QLNOITHAT\\UI\\TrangChuNV.Designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Downloads\\BCCK_XML_Nhom25\\BCCK_XML_Nhom25\\XML_QLNOITHAT\\XML_QLNOITHAT\\UI\\TrangChuNV.Designer.cs",
+              "RelativeToolTip": "XML_QLNOITHAT\\UI\\TrangChuNV.Designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswCMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:06:04.445Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 140,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
